@@ -11,9 +11,9 @@
   var FILAS_PLIEGO = 10;
 
   var FALC_META = {
-    codigo: 'FALC-XX',
+    codigo: 'FALC-40',
     version: '01',
-    fecha: '___/___/________'
+    fecha: '06/11/2026'
   };
 
   var CONTRATOS = {
